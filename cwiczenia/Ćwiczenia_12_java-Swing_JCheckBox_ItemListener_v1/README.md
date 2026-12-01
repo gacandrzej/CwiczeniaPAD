@@ -9,7 +9,7 @@ teams.
 
 1. Dodaj podstawowe metody
 
-   ```java 
+   ```java
    JCheckBox checkboxTenis = new JCheckBox("Czy grasz w tenisa?");
    ```
 
@@ -32,6 +32,12 @@ teams.
 1. Wynik w terminalu:
 
    ![terminal](../../media/2026-11-25-13-44-38.png)
+
+1. Dodaj panel centralny a w nim JLabel:
+
+   ![simple](../../media/2026-12-01-11-06-18.png)
+
+1. Obsłuż kliknięcie w checkbox.
 
 1. Druga postać aplikacji do testów:
 
